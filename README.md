@@ -1,4 +1,4 @@
-# VRAM-Aware CPU/GPU Routing for LLM Agent Text Search
+# Memory-Aware CPU/GPU Routing for LLM Agent Text Search
 
 EECS 6893 Big Data Analytics · Final Project
 
